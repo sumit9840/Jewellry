@@ -6,6 +6,7 @@ public class Seller {
 		// TODO Auto-generated method stub
 		System.out.println("Selling all design by sumit");
 		System.out.println("Sumit");
+		System.out.println("Seller");
 
 	}
 
