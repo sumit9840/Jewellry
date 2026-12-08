@@ -8,10 +8,7 @@ public class Seller {
 
 //		System.out.println("Sumit");
 //		System.out.println("Seller");
-<<<<<<< HEAD
-=======
-
->>>>>>> master
+System.out.println("Hello from local git");
 	}
 
 }
